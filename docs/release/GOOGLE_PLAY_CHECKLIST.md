@@ -3,13 +3,10 @@
 Legend: ✅ done locally · 🔑 needs your credentials / decision · 🌐 needs
 external account configuration · ⬜ to do at submission time.
 
-**Status (2026-11-02): uploaded to INTERNAL TESTING.** Version code 1
-(signed with the upload key) is on the internal track with status
-*completed*; ar + en-US listings, icon, feature graphics and screenshots are
-uploaded via `tool/release/play_publish.py`. The same version is prepared on
-the CLOSED TESTING (alpha) track as a **draft**: Play only allows draft
-releases there until the App content setup is completed in Play Console;
-then press *Start rollout to Closed testing*. Not in production.
+**Status (2026-12-07): submitted to PRODUCTION.** Version code 1 (the build
+that passed internal and closed testing) is on the production track as a
+full rollout (status *completed*), pending Google's review. Internal and
+closed testing tracks carry the same version.
 
 ## A. Completed locally
 

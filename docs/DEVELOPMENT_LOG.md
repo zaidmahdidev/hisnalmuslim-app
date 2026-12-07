@@ -80,3 +80,11 @@ Promoting version code 1 to the closed (alpha) track as *completed* was
 rejected: "Only releases with status draft may be created on draft app".
 Created it as a draft instead; it can be rolled out from Play Console once
 the App content declarations are complete.
+
+## 2026-12-07 — production release submitted
+
+Closed testing completed and production access granted (per the publisher).
+Version code 1 (the build that passed closed testing) was promoted to the
+production track as a full rollout (status completed) with AR/EN release
+notes; verified by reading the track back. Google review follows before the
+app appears on the store.
